@@ -1,0 +1,11 @@
+.banner{
+    display: flex;
+    justify-content: space-around;
+}
+.head1{
+    padding-top: 90px;
+    width: 50vw;
+}
+img{
+    height: 450px;
+}
